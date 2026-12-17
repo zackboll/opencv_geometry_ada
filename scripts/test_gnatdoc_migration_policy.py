@@ -239,6 +239,13 @@ class MigrationPolicyTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "published declaration removed or modified"):
             compatible(old, changed)
 
+    def test_successor_pin_is_not_a_production_pin(self):
+        wheel = self.write("ada_gnatdoc_enhancer-0.1.9-py3-none-any.whl", b"not the wheel")
+        with self.assertRaisesRegex(ValueError, "unrecognized official enhancer wheel filename"):
+            verify_wheel(wheel)
+        with self.assertRaisesRegex(ValueError, "official v0.1.9 wheel identity differs"):
+            verify_wheel(wheel, qualification=True)
+
     def test_07_changed_candidate_commit_rejected(self):
         revision = subprocess.check_output(["git", "-C", str(self.candidate), "rev-parse", "HEAD"],
                                            text=True).strip()

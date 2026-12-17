@@ -194,6 +194,15 @@ class CurrentDocumentationRoutingTests(unittest.TestCase):
         self.assertNotIn("continue-on-error", body)
         self.assertNotIn("|| true", body)
 
+    def test_successor_wheel_does_not_change_production_environment(self):
+        self.assertNotIn("0.1.9", self.workflow)
+        successor = self.policy.split("      - name: Verify the pinned successor wheel outside production\n", 1)[1]
+        successor = successor.split("      - name:", 1)[0]
+        self.assertIn("/tmp/successor-doc-tools/bin/python -I policy/scripts/", successor)
+        self.assertIn("--qualify-release --wheel /tmp/ada_gnatdoc_enhancer-0.1.9-", successor)
+        self.assertNotIn("PRODUCTION_DOC_", successor)
+        self.assertIn("PRODUCTION_DOC_WHEEL: /tmp/ada_gnatdoc_enhancer-0.1.5-", self.policy)
+
     def test_single_technical_acceptance_and_pages_event_matrix(self):
         self.assertEqual(self.workflow.count("name: Documentation policy acceptance"), 1)
         for event in ("pull_request", "push", "workflow_dispatch"):
