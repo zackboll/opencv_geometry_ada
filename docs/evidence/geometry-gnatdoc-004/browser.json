@@ -1,0 +1,78 @@
+{
+  "profiles": [
+    {
+      "width": 1280,
+      "colorScheme": "light",
+      "javaScriptEnabled": true,
+      "packages": 2,
+      "operations": 4,
+      "source_files": 4,
+      "clipboard": 4
+    },
+    {
+      "width": 1280,
+      "colorScheme": "light",
+      "javaScriptEnabled": false,
+      "packages": 2,
+      "operations": 4,
+      "source_files": 4,
+      "clipboard": 0
+    },
+    {
+      "width": 1280,
+      "colorScheme": "dark",
+      "javaScriptEnabled": true,
+      "packages": 2,
+      "operations": 4,
+      "source_files": 4,
+      "clipboard": 4
+    },
+    {
+      "width": 1280,
+      "colorScheme": "dark",
+      "javaScriptEnabled": false,
+      "packages": 2,
+      "operations": 4,
+      "source_files": 4,
+      "clipboard": 0
+    },
+    {
+      "width": 390,
+      "colorScheme": "light",
+      "javaScriptEnabled": true,
+      "packages": 2,
+      "operations": 4,
+      "source_files": 4,
+      "clipboard": 4
+    },
+    {
+      "width": 390,
+      "colorScheme": "light",
+      "javaScriptEnabled": false,
+      "packages": 2,
+      "operations": 4,
+      "source_files": 4,
+      "clipboard": 0
+    },
+    {
+      "width": 390,
+      "colorScheme": "dark",
+      "javaScriptEnabled": true,
+      "packages": 2,
+      "operations": 4,
+      "source_files": 4,
+      "clipboard": 4
+    },
+    {
+      "width": 390,
+      "colorScheme": "dark",
+      "javaScriptEnabled": false,
+      "packages": 2,
+      "operations": 4,
+      "source_files": 4,
+      "clipboard": 0
+    }
+  ],
+  "chromium": "159.0.8154.58",
+  "status": "pass"
+}

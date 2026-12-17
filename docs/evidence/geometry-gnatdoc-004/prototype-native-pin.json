@@ -1,0 +1,30 @@
+{
+  "bodies": {
+    "qualification-public/opencv-geometry-subdiv2d.adb": {
+      "package": "OpenCV.Geometry.Subdiv2D",
+      "sha256": "1c0dce428bceea738b9275ab6df150f64e7f61eb06bb34d65c61416919c897ac"
+    },
+    "qualification-public/opencv-geometry.adb": {
+      "package": "OpenCV.Geometry",
+      "sha256": "82ac20ecedae64c04e1fe5c4bc2a9590f8f3af215120e95053fc1e44db51c8ad"
+    }
+  },
+  "files": {
+    "api/4f90dae6ae3d13b7eca2073a4084d7aafc29ca4b1a5df10de478124a1cd77135.html": "55e4ac751c5e9167d957fcaf32295a645909ce564825ccff1eb95a80ec5fae62",
+    "api/6321b5997b10c36deb354676b6e21d46f8606071335cecd36f62445f6e701534.html": "018538fdbef120204f8cdf7bdccebf787fce4a48e42de8c4f5ccd38e5ff4c56f",
+    "api/gnatdoc.css": "e86c483e8a66f80bd653129c7ceeec99e63848ecfc308e98ea9de1693fd32e0e",
+    "api/index.html": "e5132ce2c3804326c83f7b73827770ec30467b10a67f520146667bbda8adfd23"
+  },
+  "mode": "public-specifications-and-bodies",
+  "schema_version": 2,
+  "sources": {
+    "qualification-public/opencv-geometry-subdiv2d.ads": {
+      "package": "OpenCV.Geometry.Subdiv2D",
+      "sha256": "91a3809350aeccabb3f160cec3b20c0bf45a6f5e723479daa8f79683fc893ef8"
+    },
+    "qualification-public/opencv-geometry.ads": {
+      "package": "OpenCV.Geometry",
+      "sha256": "f50a54cc634b7a823d0b79f635e3ffaae21349ef51c1ab070fa15a5262a4f102"
+    }
+  }
+}

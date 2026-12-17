@@ -17,6 +17,12 @@ the remaining roadmap are kept in
 
 ### Official v0.1.5 production integration
 
+GEOMETRY-GNATDOC-004 has a separate, non-production
+[v0.1.9 wheel qualification and schema-2 feasibility record](geometry-gnatdoc-enhancer-004.md).
+It describes release installation, manifest regeneration, source visibility,
+navigation omissions and the remaining adoption gates. These steps do not
+enable source publication on Pages.
+
 PR #58 preserves its previous commits and normally merges main
 `13d5a65d284a1117272e53c6e12cecf24643b286` (PR #65), including the corrected
 qualification fixture and released-output compatibility described in

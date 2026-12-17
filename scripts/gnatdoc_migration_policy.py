@@ -17,6 +17,13 @@ ROOT = Path(__file__).resolve().parents[1]
 VERSION = "0.1.5"
 WHEEL = "ada_gnatdoc_enhancer-0.1.5-py3-none-any.whl"
 WHEEL_SHA256 = "d712d330f213fc1909a66c47bc2c7e5e15d5ec687222bea3c4922f5243db4247"
+# Prequalify the successor archive independently of production adoption.
+# Existing workflows and bounded production commands still select WHEEL.
+RELEASES = {
+    WHEEL: (VERSION, WHEEL_SHA256),
+    "ada_gnatdoc_enhancer-0.1.9-py3-none-any.whl": (
+        "0.1.9", "62089381b58853a2737c53ad7c3207bc7b6e0e2ff4f006167faa357250e9d811"),
+}
 WORKFLOW = ".github/workflows/documentation.yml"
 CONFIGURATION = frozenset({"docs/gnatdoc-enhancer.toml", "docs/gnatdoc-authored.json"})
 TEST_REPAIRS = frozenset({
@@ -316,10 +323,13 @@ def envelope(policy, candidate, qualification_pins=False, synthetic=False):
     return protected
 
 
-def verify_wheel(path):
+def verify_wheel(path, *, qualification=False):
     data = regular(path)
-    require(path.name == WHEEL and hashlib.sha256(data).hexdigest() == WHEEL_SHA256,
-            "official v0.1.5 wheel identity differs")
+    require(path.name in (RELEASES if qualification else (WHEEL,)),
+            "unrecognized official enhancer wheel filename")
+    version, digest = RELEASES[path.name]
+    require(hashlib.sha256(data).hexdigest() == digest,
+            f"official v{version} wheel identity differs")
     # The fixed digest authenticates all archive bytes, not just its version field.
     return data
 
@@ -348,12 +358,13 @@ def native_output(source, pristine, site):
     return len(before)
 
 
-def installed_wheel(path):
-    verify_wheel(path)
+def installed_wheel(path, *, qualification=False):
+    verify_wheel(path, qualification=qualification)
+    version, digest = RELEASES[path.name if qualification else WHEEL]
     distribution = importlib.metadata.distribution("ada-gnatdoc-enhancer")
-    require(distribution.version == VERSION, "installed enhancer version differs")
+    require(distribution.version == version, "installed enhancer version differs")
     direct = json.loads(distribution.read_text("direct_url.json") or "{}")
-    require(direct.get("archive_info", {}).get("hashes", {}).get("sha256") == WHEEL_SHA256
+    require(direct.get("archive_info", {}).get("hashes", {}).get("sha256") == digest
             and "dir_info" not in direct and "vcs_info" not in direct,
             "installed enhancer is not the official wheel")
     with zipfile.ZipFile(path) as archive:
@@ -363,7 +374,7 @@ def installed_wheel(path):
     actual = {p.relative_to(package.parent).as_posix(): regular(p) for p in package.rglob("*")
               if p.is_file() and "__pycache__" not in p.parts}
     require(actual == expected, "installed enhancer module/asset substitution")
-    return {"version": VERSION, "wheel_sha256": WHEEL_SHA256}
+    return {"version": version, "wheel_sha256": digest}
 
 
 def direct_configuration(source, pristine, published):
@@ -491,17 +502,21 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--wheel", type=Path, required=True)
     parser.add_argument("--install", action="store_true")
+    parser.add_argument("--qualify-release", action="store_true",
+                        help="verify a pinned release in a non-production environment")
     for name in ("source", "pristine", "site", "core", "core-native"):
         parser.add_argument("--" + name, type=Path)
     args = parser.parse_args()
-    verify_wheel(args.wheel)
+    paths = (args.source, args.pristine, args.site, args.core, args.core_native)
+    if any(paths):
+        require(all(paths) and not args.install and not args.qualify_release,
+                "complete production validation paths required")
+    verify_wheel(args.wheel, qualification=args.qualify_release)
     if args.install:
         subprocess.run([sys.executable, "-m", "pip", "install", "--no-index", "--no-deps",
                         "--only-binary=:all:", "--force-reinstall", str(args.wheel)], check=True)
-    print(json.dumps(installed_wheel(args.wheel), sort_keys=True))
-    paths = (args.source, args.pristine, args.site, args.core, args.core_native)
+    print(json.dumps(installed_wheel(args.wheel, qualification=args.qualify_release), sort_keys=True))
     if any(paths):
-        require(all(paths) and not args.install, "complete independent validation paths required")
         # Isolated Python deliberately omits script-directory imports. Add only
         # this selected-base directory, never the candidate or its working dir.
         sys.path.insert(0, str(ROOT / "scripts"))

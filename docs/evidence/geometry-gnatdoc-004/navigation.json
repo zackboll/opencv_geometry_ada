@@ -1,0 +1,1041 @@
+{
+  "OpenCV.Geometry": {
+    "declarations": 94,
+    "specification_links": 94,
+    "callables": 62,
+    "body_links": 15,
+    "api_path": "api/4f90dae6ae3d13b7eca2073a4084d7aafc29ca4b1a5df10de478124a1cd77135.html",
+    "specification": "api/source/qualification-public/opencv-geometry.ads.html",
+    "body": "api/source/qualification-public/opencv-geometry.adb.html",
+    "public_expression_functions": {
+      "specification": 0,
+      "body": 0
+    },
+    "package_source_links": 2,
+    "omissions": [
+      {
+        "name": "Is_Natively_Supported",
+        "specification_line": 71,
+        "native_anchor": "88913bfcdf32a14f364b47fb7494827a555a82592d57f765517d5729a8cb84e3",
+        "compiler_body_line": 115,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function is_natively_supported ( feature : native_feature ) return boolean"
+      },
+      {
+        "name": "Closest_Ellipse_Points",
+        "specification_line": 115,
+        "native_anchor": "fec5ade1e5d8a3ed86580feb6e6063cda08d77d9de1075ab512b909eaeb41521",
+        "compiler_body_line": 2763,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "ellipse": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function closest_ellipse_points ( ellipse : opencv . rotated_rect ; points : contour ) return float32_point_array"
+      },
+      {
+        "name": "Closest_Ellipse_Points",
+        "specification_line": 138,
+        "native_anchor": "bc67fbd6352aa040021db1b02ce740f7af36d1eacf05be4cd687da50c01acfea",
+        "compiler_body_line": 2796,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "ellipse": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function closest_ellipse_points ( ellipse : opencv . rotated_rect ; points : float32_point_array ) return float32_point_array"
+      },
+      {
+        "name": "Contour_Area",
+        "specification_line": 157,
+        "native_anchor": "6eba25785311b9dfa6f89260d4deec8d2dcb9421e5488524380d1e0d7a43955f",
+        "compiler_body_line": 139,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "oriented": [
+            "unresolved type mark",
+            "unsupported non-integer default"
+          ],
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function contour_area ( points : contour ; oriented : boolean := false ) return opencv . float64_value"
+      },
+      {
+        "name": "Contour_Area",
+        "specification_line": 171,
+        "native_anchor": "b87b2b0105b34b29b36bfb78c579001c814170739c3920d6b3ca2653d964a98e",
+        "compiler_body_line": 2859,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "oriented": [
+            "unresolved type mark",
+            "unsupported non-integer default"
+          ],
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function contour_area ( points : float32_point_array ; oriented : boolean := false ) return opencv . float64_value"
+      },
+      {
+        "name": "Arc_Length",
+        "specification_line": 184,
+        "native_anchor": "b7d006fb301e0d7e41050441cfe03fbd187fd88eb98443c2ec166da6c7392231",
+        "compiler_body_line": 163,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "closed": [
+            "unresolved type mark"
+          ],
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function arc_length ( points : contour ; closed : boolean ) return opencv . float64_value"
+      },
+      {
+        "name": "Arc_Length",
+        "specification_line": 201,
+        "native_anchor": "d1251e2ba0d40fa33dae6a5abe25028df9b455b61a6b4a0490d34358cf3ba98e",
+        "compiler_body_line": 2884,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "closed": [
+            "unresolved type mark"
+          ],
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function arc_length ( points : float32_point_array ; closed : boolean ) return opencv . float64_value"
+      },
+      {
+        "name": "Convex_Hull",
+        "specification_line": 338,
+        "native_anchor": "efeaf4f7f954ba3f4a96fb92941b94b86def0b4dd82464912ceb14e041bea32f",
+        "compiler_body_line": 401,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "orientation": [
+            "unsupported non-integer default"
+          ]
+        },
+        "profile": "function convex_hull ( points : contour ; orientation : hull_orientation := counterclockwise ) return contour"
+      },
+      {
+        "name": "Convex_Hull",
+        "specification_line": 364,
+        "native_anchor": "e9fd00efbba2e22b27874dd98043513ccbea41028f1cef245c6f74685a161666",
+        "compiler_body_line": 3224,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "orientation": [
+            "unsupported non-integer default"
+          ]
+        },
+        "profile": "function convex_hull ( points : float32_point_array ; orientation : hull_orientation := counterclockwise ) return float32_point_array"
+      },
+      {
+        "name": "Convex_Hull_Indices",
+        "specification_line": 393,
+        "native_anchor": "35ad7a6608210a292e7308fb8d4a13455f4dcca44173285d9c215625e7cdcc3a",
+        "compiler_body_line": 481,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "orientation": [
+            "unsupported non-integer default"
+          ]
+        },
+        "profile": "function convex_hull_indices ( points : contour ; orientation : hull_orientation := counterclockwise ) return point_index_array"
+      },
+      {
+        "name": "Convex_Hull_Indices",
+        "specification_line": 417,
+        "native_anchor": "f6c6b2235880fad5a44511aa0274d38eeeb8e6a917023abcf2bdbde9fd385ee4",
+        "compiler_body_line": 3266,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "orientation": [
+            "unsupported non-integer default"
+          ]
+        },
+        "profile": "function convex_hull_indices ( points : float32_point_array ; orientation : hull_orientation := counterclockwise ) return point_index_array"
+      },
+      {
+        "name": "Minimum_Area_Rectangle",
+        "specification_line": 532,
+        "native_anchor": "6db6b75bcfeebdfa09e8a3bddd598d12a0d56235e999f6605368b649411de36a",
+        "compiler_body_line": 1214,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function minimum_area_rectangle ( points : contour ) return opencv . rotated_rect"
+      },
+      {
+        "name": "Minimum_Area_Rectangle",
+        "specification_line": 555,
+        "native_anchor": "b9957cbcf8f84e09e25136ed934363cdb27eabcb147fd4c9fbc866526be13252",
+        "compiler_body_line": 3370,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function minimum_area_rectangle ( points : float32_point_array ) return opencv . rotated_rect"
+      },
+      {
+        "name": "Fit_Ellipse",
+        "specification_line": 582,
+        "native_anchor": "726a899c9e1ab6af0ec8631c1d0414c711dd21166076b6a4f2c500a9fd0996b6",
+        "compiler_body_line": 1242,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function fit_ellipse ( points : contour ) return opencv . rotated_rect"
+      },
+      {
+        "name": "Fit_Ellipse_AMS",
+        "specification_line": 608,
+        "native_anchor": "ca25ecd050328608407023fd517fbcb09c099749523a2d6becd54fe70c211d81",
+        "compiler_body_line": 1336,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function fit_ellipse_ams ( points : contour ) return opencv . rotated_rect"
+      },
+      {
+        "name": "Fit_Ellipse_Direct",
+        "specification_line": 629,
+        "native_anchor": "fae4d1c7a78cd97ec9c6e011e030eec27b964cd8351350d2be2f3f060826ed84",
+        "compiler_body_line": 1447,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function fit_ellipse_direct ( points : contour ) return opencv . rotated_rect"
+      },
+      {
+        "name": "Fit_Ellipse",
+        "specification_line": 650,
+        "native_anchor": "6418c2a393ef25dfc8632bfb53d435538044a67ab6aa92020f2787e0d45b7288",
+        "compiler_body_line": 3502,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function fit_ellipse ( points : float32_point_array ) return opencv . rotated_rect"
+      },
+      {
+        "name": "Fit_Ellipse_AMS",
+        "specification_line": 663,
+        "native_anchor": "783e18e41670b657b3455fd46b47e4553f1af4cd2bed46d53178a07c9032c3a9",
+        "compiler_body_line": 3508,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function fit_ellipse_ams ( points : float32_point_array ) return opencv . rotated_rect"
+      },
+      {
+        "name": "Fit_Ellipse_Direct",
+        "specification_line": 676,
+        "native_anchor": "c30f46143f74379778e65447bf85dfd14babc25f6694a48b3c707e4dc937b325",
+        "compiler_body_line": 3514,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function fit_ellipse_direct ( points : float32_point_array ) return opencv . rotated_rect"
+      },
+      {
+        "name": "Fit_Line_2D",
+        "specification_line": 742,
+        "native_anchor": "7d7e8172b914b72e0bd0d4c553c8cad54e3c27d43bd328d6a29784281687f0d4",
+        "compiler_body_line": 1386,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "distance": [
+            "unsupported non-integer default"
+          ],
+          "parameter": [
+            "unresolved type mark",
+            "unsupported non-integer default"
+          ],
+          "radius_accuracy": [
+            "unresolved type mark",
+            "unsupported non-integer default"
+          ],
+          "angle_accuracy": [
+            "unresolved type mark",
+            "unsupported non-integer default"
+          ]
+        },
+        "profile": "function fit_line_2d ( points : contour ; distance : line_fit_distance := l2 ; parameter : opencv . float64_value := 0.0 ; radius_accuracy : opencv . float64_value := 0.01 ; angle_accuracy : opencv . float64_value := 0.01 ) return fitted_line_2d"
+      },
+      {
+        "name": "Fit_Line_2D",
+        "specification_line": 782,
+        "native_anchor": "371e44b4cc7f17d3dd4760c513037e287bbef2ca1572084ab32b2806858d9958",
+        "compiler_body_line": 3520,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "distance": [
+            "unsupported non-integer default"
+          ],
+          "parameter": [
+            "unresolved type mark",
+            "unsupported non-integer default"
+          ],
+          "radius_accuracy": [
+            "unresolved type mark",
+            "unsupported non-integer default"
+          ],
+          "angle_accuracy": [
+            "unresolved type mark",
+            "unsupported non-integer default"
+          ]
+        },
+        "profile": "function fit_line_2d ( points : float32_point_array ; distance : line_fit_distance := l2 ; parameter : opencv . float64_value := 0.0 ; radius_accuracy : opencv . float64_value := 0.01 ; angle_accuracy : opencv . float64_value := 0.01 ) return fitted_line_2d"
+      },
+      {
+        "name": "Box_Points",
+        "specification_line": 810,
+        "native_anchor": "ff65c1d26d55afeda2fe7a7e7788a233c58ba7052def5ee1ff4410904a4cd3b3",
+        "compiler_body_line": 1157,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "box": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function box_points ( box : opencv . rotated_rect ) return box_vertices"
+      },
+      {
+        "name": "Intersect_Convex_Polygons",
+        "specification_line": 871,
+        "native_anchor": "16afa6aa06b5512f3acb168efd143327bf4fc2bb960fea889153af4f1767822a",
+        "compiler_body_line": 1712,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "handle_nested": [
+            "unresolved type mark",
+            "unsupported non-integer default"
+          ]
+        },
+        "profile": "function intersect_convex_polygons ( left , right : contour ; handle_nested : boolean := true ) return convex_polygon_intersection"
+      },
+      {
+        "name": "Intersect_Convex_Polygons",
+        "specification_line": 911,
+        "native_anchor": "4a17247596647dad23c772a762cd75e4bf1a7724337bd1bbe9049e5826fe2a56",
+        "compiler_body_line": 3655,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "handle_nested": [
+            "unresolved type mark",
+            "unsupported non-integer default"
+          ]
+        },
+        "profile": "function intersect_convex_polygons ( left , right : float32_point_array ; handle_nested : boolean := true ) return convex_polygon_intersection"
+      },
+      {
+        "name": "Intersect_Convex_Polygons_Extended_Float32",
+        "specification_line": 963,
+        "native_anchor": "20d07f402335d362a5b512a9e975a5b75c42e222c45e5bbc5cb71f0886bb5604",
+        "compiler_body_line": 3750,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "handle_nested": [
+            "unresolved type mark",
+            "unsupported non-integer default"
+          ]
+        },
+        "profile": "function intersect_convex_polygons_extended_float32 ( left , right : float32_point_array ; handle_nested : boolean := true ) return convex_polygon_intersection"
+      },
+      {
+        "name": "Intersect_Rotated_Rectangles",
+        "specification_line": 1008,
+        "native_anchor": "4b53c026be5fe7719392b5222e12dc8eb8c19091f7ec80f6f25d7bcf01065c2f",
+        "compiler_body_line": 1784,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "left": [
+            "unresolved type mark"
+          ],
+          "right": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function intersect_rotated_rectangles ( left , right : opencv . rotated_rect ) return rotated_rectangle_intersection"
+      },
+      {
+        "name": "Approximate_Curve",
+        "specification_line": 1028,
+        "native_anchor": "aea1319c5bef8a0978afde90a41a0c9ed0ea2ec5879617420204bdfc2dd5779d",
+        "compiler_body_line": 703,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "epsilon": [
+            "unresolved type mark"
+          ],
+          "closed": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function approximate_curve ( points : contour ; epsilon : opencv . float64_value ; closed : boolean ) return contour"
+      },
+      {
+        "name": "Approximate_Curve",
+        "specification_line": 1055,
+        "native_anchor": "ed6414090f62a3ccfe23137fb30a78c5777093407c31c75b16d9c29dbe434d6c",
+        "compiler_body_line": 3321,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "epsilon": [
+            "unresolved type mark"
+          ],
+          "closed": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function approximate_curve ( points : float32_point_array ; epsilon : opencv . float64_value ; closed : boolean ) return float32_point_array"
+      },
+      {
+        "name": "Bounding_Rect",
+        "specification_line": 1071,
+        "native_anchor": "e329b99bf3fe4eb1bc3cb680d6e9fecd385e4481bd674bf56196f82e1ed28193",
+        "compiler_body_line": 784,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function bounding_rect ( points : contour ) return opencv . rect"
+      },
+      {
+        "name": "Bounding_Rect",
+        "specification_line": 1089,
+        "native_anchor": "504d01c7c30acd2af11e5ebfddcdd3e6d84a384892b23e1d8898945b5f399147",
+        "compiler_body_line": 2969,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function bounding_rect ( points : float32_point_array ) return opencv . rect"
+      },
+      {
+        "name": "Is_Convex",
+        "specification_line": 1101,
+        "native_anchor": "080079331f4318458c70b36a79c350c64626d5ea73e20606331af853a0b3cdb7",
+        "compiler_body_line": 803,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function is_convex ( points : contour ) return boolean"
+      },
+      {
+        "name": "Is_Convex",
+        "specification_line": 1118,
+        "native_anchor": "480099f6973d14cc45b3c758fe43449d5296e50e5febb3a34327f5579b558e39",
+        "compiler_body_line": 3006,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function is_convex ( points : float32_point_array ) return boolean"
+      },
+      {
+        "name": "Match_Shapes",
+        "specification_line": 1148,
+        "native_anchor": "35b61d95acc2ad90daf79d41a2869c92d398092b0f0e6c1c024cd58b096a5ac7",
+        "compiler_body_line": 833,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function match_shapes ( left , right : contour ; method : shape_match_method ) return opencv . float64_value"
+      },
+      {
+        "name": "Match_Shapes",
+        "specification_line": 1169,
+        "native_anchor": "575475a23f635490f92359d9ab8fedf64c5ee7649a27975e80446d46be48c8f2",
+        "compiler_body_line": 3055,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function match_shapes ( left , right : float32_point_array ; method : shape_match_method ) return opencv . float64_value"
+      },
+      {
+        "name": "Locate_Point",
+        "specification_line": 1197,
+        "native_anchor": "4ff226bea8dc6e2e024183f952b2985db3116792c3b3b0741cdb15c525017bb2",
+        "compiler_body_line": 913,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "query": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function locate_point ( points : contour ; query : opencv . float32_point ) return contour_point_location"
+      },
+      {
+        "name": "Signed_Distance_To_Contour",
+        "specification_line": 1217,
+        "native_anchor": "93214d3574ab96fe5bf911eded86a254c5b84fc2b03c6146dce2905b4b075b8f",
+        "compiler_body_line": 936,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "query": [
+            "unresolved type mark"
+          ],
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function signed_distance_to_contour ( points : contour ; query : opencv . float32_point ) return opencv . float64_value"
+      },
+      {
+        "name": "Locate_Point",
+        "specification_line": 1244,
+        "native_anchor": "e6db01e559791503e14eed56c66f5e73061343dbc786825c72a04d6793897cfa",
+        "compiler_body_line": 3141,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "query": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function locate_point ( points : float32_point_array ; query : opencv . float32_point ) return contour_point_location"
+      },
+      {
+        "name": "Signed_Distance_To_Contour",
+        "specification_line": 1267,
+        "native_anchor": "027fe991fd93861cdcc765dbdb2335157727496cb61f20e03f3af152b3d25ab6",
+        "compiler_body_line": 3173,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "query": [
+            "unresolved type mark"
+          ],
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function signed_distance_to_contour ( points : float32_point_array ; query : opencv . float32_point ) return opencv . float64_value"
+      },
+      {
+        "name": "Get_Rotation_Matrix_2D",
+        "specification_line": 1402,
+        "native_anchor": "ec068289d836e143df9ec9f805316133f312bb13fea8eb378ba187612166f35c",
+        "compiler_body_line": 1521,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "center": [
+            "unresolved type mark"
+          ],
+          "angle": [
+            "unresolved type mark"
+          ],
+          "scale": [
+            "unresolved type mark",
+            "unsupported non-integer default"
+          ],
+          "units": [
+            "unresolved type mark",
+            "unsupported non-integer default"
+          ],
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function get_rotation_matrix_2d ( center : opencv . float32_point ; angle : opencv . float64_value ; scale : opencv . float64_value := 1.0 ; units : opencv . angle_unit := opencv . degrees ) return opencv . core . mat"
+      },
+      {
+        "name": "To_Mat",
+        "specification_line": 1448,
+        "native_anchor": "c8ab39c53064a2c19a4275032d4b0c233dbad49aa6aba9554289e2d3fb5143ef",
+        "compiler_body_line": 1857,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function to_mat ( transform : affine_transform_2d ) return opencv . core . mat"
+      },
+      {
+        "name": "To_Mat",
+        "specification_line": 1457,
+        "native_anchor": "598a9348b2d1d0dd408f599cc6bf51d53a7b233acfb0e0bb31b009d36474e267",
+        "compiler_body_line": 1876,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function to_mat ( transform : perspective_transform_2d ) return opencv . core . mat"
+      },
+      {
+        "name": "Affine_From_Mat",
+        "specification_line": 1469,
+        "native_anchor": "c236238682a374faa6658f1540a6d6e49b083a627be9caa08f8399a917736866",
+        "compiler_body_line": 1930,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "matrix": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function affine_from_mat ( matrix : opencv . core . mat ) return affine_transform_2d"
+      },
+      {
+        "name": "Perspective_From_Mat",
+        "specification_line": 1481,
+        "native_anchor": "5e9999554df518364b7aa11c96e44b411bfc38f81a4f9ec26adc7d17906f54e5",
+        "compiler_body_line": 1945,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "matrix": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function perspective_from_mat ( matrix : opencv . core . mat ) return perspective_transform_2d"
+      },
+      {
+        "name": "Get_Rotation_Affine_Transform_2D",
+        "specification_line": 1496,
+        "native_anchor": "4c715f7746bbd6db1d59be7294efcc5efd58a1dbf1cc96e26dc32c8ebafaf60a",
+        "compiler_body_line": 1960,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "center": [
+            "unresolved type mark"
+          ],
+          "angle": [
+            "unresolved type mark"
+          ],
+          "scale": [
+            "unresolved type mark",
+            "unsupported non-integer default"
+          ],
+          "units": [
+            "unresolved type mark",
+            "unsupported non-integer default"
+          ]
+        },
+        "profile": "function get_rotation_affine_transform_2d ( center : opencv . float32_point ; angle : opencv . float64_value ; scale : opencv . float64_value := 1.0 ; units : opencv . angle_unit := opencv . degrees ) return affine_transform_2d"
+      },
+      {
+        "name": "Get_Perspective_Transform",
+        "specification_line": 1654,
+        "native_anchor": "5a5df1d42190dd5657e6042b3f87e746e7ce334f13998d283ab2ee7c1f279924",
+        "compiler_body_line": 2366,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "method": [
+            "unsupported non-integer default"
+          ]
+        },
+        "profile": "function get_perspective_transform ( source , destination : float32_point_array ; method : perspective_solve_method := lu_decomposition ) return perspective_transform_2d"
+      },
+      {
+        "name": "Transform_Point",
+        "specification_line": 1672,
+        "native_anchor": "549574f469e3de56e9bd121289bc8795ad2a8174ac09c890f11d943379019a61",
+        "compiler_body_line": 2432,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "point": [
+            "unresolved type mark"
+          ],
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function transform_point ( transform : affine_transform_2d ; point : opencv . float32_point ) return opencv . float32_point"
+      },
+      {
+        "name": "Transform_Point",
+        "specification_line": 1691,
+        "native_anchor": "21166afd9f59d286e4bb8ccb0983d6cea45e297f95402b567b6133564867f734",
+        "compiler_body_line": 2474,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "point": [
+            "unresolved type mark"
+          ],
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function transform_point ( transform : perspective_transform_2d ; point : opencv . float32_point ) return opencv . float32_point"
+      }
+    ],
+    "verified": [
+      {
+        "name": "Compute_Moments",
+        "specification_line": 276,
+        "native_anchor": "c642cb235fd1a186a6931d5b096a470540874134763c57963bd5f0e8971ab352",
+        "compiler_body_line": 250
+      },
+      {
+        "name": "Compute_Moments",
+        "specification_line": 292,
+        "native_anchor": "74fa63895656ba695c0f4b576fbe414bfdfc040e363923bae9265f28effde9aa",
+        "compiler_body_line": 2913
+      },
+      {
+        "name": "Hu_Moments",
+        "specification_line": 316,
+        "native_anchor": "d257faa4b426cf20cd12570d02d52d292e2bd638cc44b4fff579bf0dfe295f17",
+        "compiler_body_line": 341
+      },
+      {
+        "name": "Convexity_Defects",
+        "specification_line": 480,
+        "native_anchor": "c8ffc5c2dcf41b985cf974ed054f8f9704dc79c2b9a1ba6f5017fae7e0f2c5b1",
+        "compiler_body_line": 685
+      },
+      {
+        "name": "Convexity_Defects",
+        "specification_line": 503,
+        "native_anchor": "e3af6cddd2130d76d582abd853eb01536afabf8b90a50fa6732c77e1f6423797",
+        "compiler_body_line": 692
+      },
+      {
+        "name": "Minimum_Enclosing_Circle",
+        "specification_line": 1298,
+        "native_anchor": "93d6b5c797bd2d2dcc1690febba6455143d7ef91e21981e6f319903b49555f78",
+        "compiler_body_line": 999
+      },
+      {
+        "name": "Minimum_Enclosing_Circle",
+        "specification_line": 1328,
+        "native_anchor": "bd6955f2bff30fe6242f626cb6987754094fbcf74a010518a72fdc8a32d98c24",
+        "compiler_body_line": 3404
+      },
+      {
+        "name": "Minimum_Enclosing_Triangle",
+        "specification_line": 1372,
+        "native_anchor": "088dc36517e1a4aff3bdae7106cf93acf22524e0e8db5603db033c52d1169d68",
+        "compiler_body_line": 1061
+      },
+      {
+        "name": "Compose",
+        "specification_line": 1513,
+        "native_anchor": "e531443a7070a9de46294d2f0c9331f4e211d0637465efbc4f0aa87cb12f91ea",
+        "compiler_body_line": 2036
+      },
+      {
+        "name": "Compose",
+        "specification_line": 1525,
+        "native_anchor": "30f9e90b928d4d8c595d0bc2cc3d1427b1fa1d3222ac0fb4449d2c6fc18eecd0",
+        "compiler_body_line": 2010
+      },
+      {
+        "name": "Invert_Perspective_Transform",
+        "specification_line": 1551,
+        "native_anchor": "3dc9e46b16182751e2a6a15b95a736224c0682bb3baef1eacce2e51d942a2d0e",
+        "compiler_body_line": 2090
+      },
+      {
+        "name": "Get_Affine_Transform",
+        "specification_line": 1578,
+        "native_anchor": "d4d18c9ccf30c84a7531ac81885280060fdc40d12adb7e7ddd077c2ac3ba24f0",
+        "compiler_body_line": 2289
+      },
+      {
+        "name": "Invert_Affine_Transform",
+        "specification_line": 1601,
+        "native_anchor": "9684641ee32404bbc291f5728a485edf3e8e7b556f04ce9af81827180a9ea6c3",
+        "compiler_body_line": 2322
+      },
+      {
+        "name": "Transform_Points",
+        "specification_line": 1708,
+        "native_anchor": "75937b73150b80f463933d8acbd67019c94ef394205e389cea66108abf089111",
+        "compiler_body_line": 2532
+      },
+      {
+        "name": "Transform_Points",
+        "specification_line": 1727,
+        "native_anchor": "38b3024a5d42687fec7fa2533b03ec6a1fafdc9ba9c8c8036313743fcbf0897b",
+        "compiler_body_line": 2556
+      }
+    ],
+    "links_back_to_api": 0
+  },
+  "OpenCV.Geometry.Subdiv2D": {
+    "declarations": 44,
+    "specification_links": 44,
+    "callables": 25,
+    "body_links": 16,
+    "api_path": "api/6321b5997b10c36deb354676b6e21d46f8606071335cecd36f62445f6e701534.html",
+    "specification": "api/source/qualification-public/opencv-geometry-subdiv2d.ads.html",
+    "body": "api/source/qualification-public/opencv-geometry-subdiv2d.adb.html",
+    "public_expression_functions": {
+      "specification": 0,
+      "body": 0
+    },
+    "package_source_links": 2,
+    "omissions": [
+      {
+        "name": "Create",
+        "specification_line": 122,
+        "native_anchor": "f1ed3ec83a6df7197b87f750151e7e2aa4f2397f8c4e61c008f205173a329c76",
+        "compiler_body_line": 184,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "bounds": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function create ( bounds : opencv . rect ) return subdivision"
+      },
+      {
+        "name": "Reset",
+        "specification_line": 148,
+        "native_anchor": "78cad4e7575c44c2e65e72335848e764c0cefd803dfae2d46a002e02fd5e50b9",
+        "compiler_body_line": 191,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "bounds": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "procedure reset ( object : in out subdivision ; bounds : opencv . rect )"
+      },
+      {
+        "name": "Is_Ready",
+        "specification_line": 175,
+        "native_anchor": "1dba028766a42c4b730b73e78df21edd66461caa5c6a52b32ca25cb9987bb425",
+        "compiler_body_line": 256,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function is_ready ( object : subdivision ) return boolean"
+      },
+      {
+        "name": "Bounds",
+        "specification_line": 184,
+        "native_anchor": "84ae12c265ab51107ff60d0639974a089298c5746103783fff3ef63927ffe9ab",
+        "compiler_body_line": 263,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function bounds ( object : subdivision ) return opencv . rect"
+      },
+      {
+        "name": "Insert",
+        "specification_line": 210,
+        "native_anchor": "c5833967df20dd7e966292b6dc5425b3fe8447b6615fdd59ee780fa1d27346c6",
+        "compiler_body_line": 287,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "point": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function insert ( object : in out subdivision ; point : opencv . float32_point ) return vertex_id"
+      },
+      {
+        "name": "Locate",
+        "specification_line": 268,
+        "native_anchor": "fbfdbf46f2545c15887368c29713f59ae1c2afbd27f47be65777acc8b4d44c43",
+        "compiler_body_line": 367,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "point": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function locate ( object : in out subdivision ; point : opencv . float32_point ) return locate_result"
+      },
+      {
+        "name": "Find_Nearest",
+        "specification_line": 304,
+        "native_anchor": "b597c65821fbff756de2b3f7c927b5f360599958ed84aab216ba14ea54562eb3",
+        "compiler_body_line": 406,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "point": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function find_nearest ( object : in out subdivision ; point : opencv . float32_point ) return nearest_result"
+      },
+      {
+        "name": "Vertex_Point",
+        "specification_line": 488,
+        "native_anchor": "e534b3fbdfcf897aa843fdcda37d3655fe8a6c23a74f27ada360ed1c2793f3ae",
+        "compiler_body_line": 820,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "return type": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function vertex_point ( object : subdivision ; vertex : vertex_id ) return opencv . float32_point"
+      },
+      {
+        "name": "Facet_Points",
+        "specification_line": 558,
+        "native_anchor": "d9d0858b70058d688f0dc7ec0b09e3a4b3fa4f1b0de3dfb09553beab0976fadc",
+        "compiler_body_line": 834,
+        "reason": "unsupported-or-unresolved-profile",
+        "unresolved_profile_parts": {
+          "index": [
+            "unresolved type mark"
+          ]
+        },
+        "profile": "function facet_points ( diagram : voronoi_diagram ; index : positive ) return float32_point_array"
+      }
+    ],
+    "verified": [
+      {
+        "name": "Create_Float32",
+        "specification_line": 130,
+        "native_anchor": "c83e0ed56ddd87e613028f87ca967f2da1a90be5751ac14cea2d20884a5cfaa5",
+        "compiler_body_line": 220
+      },
+      {
+        "name": "Reset_Float32",
+        "specification_line": 163,
+        "native_anchor": "c4ebe8e3910bba90be1b27e3a1c5b9cfca8808da57edca77f449b3e6b1f09993",
+        "compiler_body_line": 228
+      },
+      {
+        "name": "Bounds_Float32",
+        "specification_line": 194,
+        "native_anchor": "8373cc3123ae8722a02c20fe75624324a05b240e96e48ff9037199ef989f6b86",
+        "compiler_body_line": 278
+      },
+      {
+        "name": "Insert",
+        "specification_line": 226,
+        "native_anchor": "2d682176b7e149bf13a16d367cc17e78deced31317ada954300c221a384ede35",
+        "compiler_body_line": 309
+      },
+      {
+        "name": "Edge_List",
+        "specification_line": 335,
+        "native_anchor": "51c30b3309ed26d54c340ebf9856de71182aab08b217deaf686d658b4f3ab40b",
+        "compiler_body_line": 581
+      },
+      {
+        "name": "Leading_Edge_List",
+        "specification_line": 347,
+        "native_anchor": "6b327953f9eb1d4d7e518e7149ce1976680326aa5e337d616c31f2a2eb3e5490",
+        "compiler_body_line": 592
+      },
+      {
+        "name": "Triangle_List",
+        "specification_line": 359,
+        "native_anchor": "8413db754673e07fff9f3958b92e006c6795a6a04ee22052af1b67edb41315e6",
+        "compiler_body_line": 603
+      },
+      {
+        "name": "Navigate",
+        "specification_line": 421,
+        "native_anchor": "a7ad958478fe2b1a3b54eb1901fdf350b7603cba7deec6ad41dc5989da119123",
+        "compiler_body_line": 674
+      },
+      {
+        "name": "Next_Edge",
+        "specification_line": 432,
+        "native_anchor": "53885852c2b270c017202fa66ac34ead99925feff5171f25eb2f9974eb9b4579",
+        "compiler_body_line": 692
+      },
+      {
+        "name": "Rotate",
+        "specification_line": 440,
+        "native_anchor": "231a4c73968ecfe809a383b8aa8250e757965b378a715ec20da7cfe05b7c8297",
+        "compiler_body_line": 706
+      },
+      {
+        "name": "Symmetric_Edge",
+        "specification_line": 450,
+        "native_anchor": "603aef11200a5330fae979463002638ce4e2361b49be81fd844a7a571496c936",
+        "compiler_body_line": 724
+      },
+      {
+        "name": "Origin",
+        "specification_line": 467,
+        "native_anchor": "b8cda029656252b719904711289d9b8a20388c14b115057a2d7afccd7a8037bc",
+        "compiler_body_line": 752
+      },
+      {
+        "name": "Destination",
+        "specification_line": 475,
+        "native_anchor": "ed071994bb70f5747223262217d0d65bff03048e7986743e3cc16dd7ec46215f",
+        "compiler_body_line": 766
+      },
+      {
+        "name": "First_Edge",
+        "specification_line": 498,
+        "native_anchor": "b125253f5c455a7da363afe004c112ca954a86d3ed0f6c6d15aea023f7c78ca6",
+        "compiler_body_line": 826
+      },
+      {
+        "name": "Voronoi_Facets",
+        "specification_line": 569,
+        "native_anchor": "e0402b3aee8b3781289bab36d68dc32c0ec62ce50d276fbb333035ae0d6757ea",
+        "compiler_body_line": 1061
+      },
+      {
+        "name": "Voronoi_Facets",
+        "specification_line": 586,
+        "native_anchor": "0bf4599039a7b13e965e24657a52ac19280f856f1903755ea34285df69c39ab7",
+        "compiler_body_line": 1072
+      }
+    ],
+    "links_back_to_api": 0
+  }
+}

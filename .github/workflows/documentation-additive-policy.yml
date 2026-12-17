@@ -93,6 +93,13 @@ jobs:
           /tmp/production-doc-tools/bin/pip install -r baseline/docs/requirements.txt
           curl --fail --location --output /tmp/ada_gnatdoc_enhancer-0.1.5-py3-none-any.whl https://github.com/zackboll/ada-gnatdoc-enhancer/releases/download/v0.1.5/ada_gnatdoc_enhancer-0.1.5-py3-none-any.whl
           /tmp/production-doc-tools/bin/python -I baseline/scripts/gnatdoc_migration_policy.py --wheel /tmp/ada_gnatdoc_enhancer-0.1.5-py3-none-any.whl --install
+      - name: Verify the pinned successor wheel outside production
+        if: steps.selection.outputs.mode == 'maintenance'
+        run: |
+          python3 -m venv /tmp/successor-doc-tools
+          curl --fail --location --output /tmp/ada_gnatdoc_enhancer-0.1.9-py3-none-any.whl https://github.com/zackboll/ada-gnatdoc-enhancer/releases/download/v0.1.9/ada_gnatdoc_enhancer-0.1.9-py3-none-any.whl
+          /tmp/successor-doc-tools/bin/python -I policy/scripts/gnatdoc_migration_policy.py --qualify-release --wheel /tmp/ada_gnatdoc_enhancer-0.1.9-py3-none-any.whl --install
+          /tmp/successor-doc-tools/bin/pip check
       - name: Execute real production migration preview
         if: steps.selection.outputs.mode == 'maintenance'
         working-directory: candidate

@@ -87,6 +87,7 @@ published history.
 | DOC-004 package- and operation-level browser | `feature/geometry-doc-004-navigation` | #33 (retargeted to `main`) | Merged as `d262045`; deployed |
 | DOC-005 guides and compiled examples | `feature/geometry-doc-005-guides` | #34 (retargeted to `main`) | Open; head `999cec2` |
 | DOC-006 final qualification | `feature/geometry-doc-006-final-qualification` | pending (DOC-005 branch) | Qualified locally |
+| GEOMETRY-GNATDOC-004 source browsing | `feature/geometry-gnatdoc-004-source-navigation` | Policy maintenance first (`main`) | [Prototype and blockers](geometry-gnatdoc-enhancer-004.md); no production adoption |
 
 ## Feature-parity matrix (Core `c0709f8`, Imgproc `19ce364` versus Geometry)
 

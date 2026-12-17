@@ -1,0 +1,8 @@
+{
+  "missing body page": "gnatdoc-enhancer: published file differs from reconstructed output: api/source/qualification-public/opencv-geometry.adb.html",
+  "body text": "gnatdoc-enhancer: published file differs from reconstructed output: api/source/qualification-public/opencv-geometry.adb.html",
+  "unapproved page": "gnatdoc-enhancer: unapproved output file: api/source/qualification-public/internal.adb.html",
+  "staged body": "gnatdoc-enhancer: package bodies differ from independently pinned input",
+  "re-sealed source output": "gnatdoc-enhancer: source-view ownership/link inventory mismatch",
+  "wrong native anchor": "gnatdoc-enhancer: published file differs from reconstructed output: api/4f90dae6ae3d13b7eca2073a4084d7aafc29ca4b1a5df10de478124a1cd77135.html"
+}
